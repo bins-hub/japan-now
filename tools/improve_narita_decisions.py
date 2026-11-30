@@ -25,6 +25,9 @@ for lang,c in data['locales'].items():
   # Time source for Ueno journey is Keisei's overview, not its ticket FAQ.
   if not nex:sources+='<p>'+ext('https://www.keisei.co.jp/keisei/tetudou/skyliner/us/skyliner/index.php','Skyliner · 41 min')+'</p>'
   body=panel(heads[0],para(ps[0])+table(c,c['nexrows'] if nex else c['skyrows'],heads[0]))
+  if nex:
+   references=ext(data['sources'][2],'Keisei Skyliner')+' · '+ext(data['sources'][7],'JR · NAVITIME')
+   body=body.replace('</section>','<h3>'+escape(c['pairTitle'])+'</h3>'+para(c['pairText'])+'<p>2026-12-01 · '+references+'</p></section>')
   body+=panel(heads[1],para(ps[1])+para(ps[2])+ext(maps[0],c['map'],'btn'))
   tail=para(ps[3])+(para(c['notice']) if nex else '')+para(c['unknown'])
   tail+=ext('https://www.jreast.co.jp/en/multi/nex/' if nex else 'https://keisei.ekitan.com/naritaacs-i/timetable',c['time'],'btn')+sources
