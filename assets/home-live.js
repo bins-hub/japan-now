@@ -24,7 +24,7 @@
   // Only one video is ever embedded: the thumbnail buttons simply switch its source.
   // These are existing JAPULSE camera candidates, NOT verified currently-live streams.
   const cameras = [
-    { id:"dfVK7ld38Ys", names:{ko:"도쿄 시부야",en:"Tokyo Shibuya",ja:"東京・渋谷",zh:"东京涩谷"} },
+    { id:"5B4LmH4JbnY", names:{ko:"도쿄 시부야",en:"Tokyo Shibuya",ja:"東京・渋谷",zh:"东京涩谷"} },
     { id:"6OgYfTMOmhY", names:{ko:"오사카 도톤보리",en:"Osaka Dotonbori",ja:"大阪・道頓堀",zh:"大阪道顿堀"} },
     { id:"1cnReFAU04k", names:{ko:"후지산",en:"Mount Fuji",ja:"富士山",zh:"富士山"} },
     { id:"RBHsITnIoI0", names:{ko:"삿포로",en:"Sapporo",ja:"札幌",zh:"札幌"} },
@@ -34,9 +34,8 @@
   // Broadcasts may end or restrict embedding. Try alternate PUBLIC original uploads
   // for the SAME Shibuya crossing before showing an error. Never claim LIVE status.
   const alternativeFeeds = {
-    "dfVK7ld38Ys": [
-      "BBQpLKc1P04", // ANNnewsCH, another Shibuya live broadcast
-      "f50R4vDlCmA"  // iTSCOM, Shibuya camera
+    "5B4LmH4JbnY": [
+      "dfVK7ld38Ys" // FNN Prime Online, Shibuya crossing
     ]
   };
   let alternateIndex = 0;
@@ -112,8 +111,8 @@
     waiting();
     if (player && ready) {
       try { player.mute(); player.loadVideoById(activeId); }
-      catch (_) { fallback(copy.error); return; }
-      watchTimer=setTimeout(function(){if(!playing)fallback(copy.blocked);},12000);
+      catch (_) { if(!tryAnotherTokyoFeed()) fallback(copy.error); return; }
+      watchTimer=setTimeout(function(){if(!playing&&!tryAnotherTokyoFeed())fallback(copy.blocked);},12000);
     } else if (!connecting) start();
   }
   let player = null, connecting = false, ready = false, playing = false, watchTimer = 0, apiPromise = null, playSeq = 0;
@@ -203,7 +202,7 @@
             connecting = false; ready = true;
             try { event.target.mute(); if (activeId !== cameraIdAtStart) event.target.loadVideoById(activeId); else event.target.playVideo(); } catch (_) { fallback(copy.blocked); }
             clearTimer();
-            watchTimer = setTimeout(function () { if (!playing) fallback(copy.blocked); }, 12000);
+            watchTimer = setTimeout(function () { if (!playing && !tryAnotherTokyoFeed()) fallback(copy.blocked); }, 12000);
           },
           onStateChange: function (event) {
             if (seq !== playSeq) return;
