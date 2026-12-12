@@ -4,6 +4,8 @@ const fs=require('node:fs'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const pages=new Set([...xml.matchAll(/<loc>(https:\/\/japulse\.com\/[^<]*)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
+// Pages kept out of the index during AdSense review stay linkable but are not sitemap pages.
+const reviewNoindex=new Set(JSON.parse(fs.readFileSync(path.join(root,'content/review-noindex.json'),'utf8')).map(u=>new URL(u).pathname));
 const failures=[];let links=0,foreign=0;
 const fileFor=p=>path.join(root,p.endsWith('/')?p.slice(1)+'index.html':p.slice(1));
 for(const page of pages){
@@ -22,7 +24,7 @@ for(const page of pages){
   const target=u.pathname;const isAsset=/\.(?:css|js|png|jpe?g|webp|svg|gif|ico|xml|json|webmanifest|pdf|txt|woff2?|mp4)$/i.test(target);
   if(target==='/'||target===page&&u.hash==='') {links++;continue;}
   if(isAsset){if(!fs.existsSync(path.join(root,target.slice(1))))failures.push(page+' missing asset '+raw);}
-  else if(target.endsWith('/')){if(!pages.has(target))failures.push(page+' unlisted page '+raw);}
+  else if(target.endsWith('/')){if(!pages.has(target)&&!(reviewNoindex.has(target)&&fs.existsSync(fileFor(target))))failures.push(page+' unlisted page '+raw);}
   else if(!fs.existsSync(path.join(root,target.slice(1))))failures.push(page+' missing path '+raw);
   if(u.hash&&target.endsWith('/')&&pages.has(target)){
    const frag=decodeURIComponent(u.hash.slice(1));

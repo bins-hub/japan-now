@@ -7,6 +7,8 @@ const airportRoutes = ['narita-shinjuku','haneda-shinagawa','kansai-namba','nari
 const read = path => fs.readFileSync(path,'utf8');
 const home = read('move/index.html');
 const sitemap = read('sitemap.xml');
+// Thin pages intentionally kept out of the index during AdSense review (content/review-noindex.json).
+const reviewNoindex = new Set(JSON.parse(read('content/review-noindex.json')));
 function uniqueIds(html, path) {
   const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);
   assert.equal(new Set(ids).size,ids.length,path+' has duplicate IDs');
@@ -45,7 +47,8 @@ for(const slug of airportRoutes){
  const path='move/'+slug+'/index.html',html=read(path),url='https://japulse.com/move/'+slug+'/';
  uniqueIds(html,path);scriptsValid(html,path);
  assert.ok(html.includes('rel="canonical" href="'+url+'"'),path+' canonical missing');
- assert.ok(sitemap.includes('<loc>'+url+'</loc>'),path+' sitemap entry missing');
+ if(reviewNoindex.has(url)) assert.ok(/<meta name="robots" content="noindex,follow"/.test(html)&&!sitemap.includes('<loc>'+url+'</loc>'),path+' review-noindex page must be noindex and outside sitemap');
+ else assert.ok(sitemap.includes('<loc>'+url+'</loc>'),path+' sitemap entry missing');
  assert.ok(home.includes('href="/move/'+slug+'/"'),path+' MOVE internal link missing');
  assert.ok(html.includes('<title>') && html.includes('</title>'),path+' title missing');
  assert.ok(html.includes('name="description"'),path+' description missing');

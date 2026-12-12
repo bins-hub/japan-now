@@ -39,8 +39,8 @@
     "source": "about/",
     "language": "ko",
     "url": "https://japulse.com/about/",
-    "source_title": "JAPAN NOW 소개 | JAPAN NOW",
-    "title": "JAPAN NOW 소개 | JAPAN NOW",
+    "source_title": "JAPULSE 소개 | JAPULSE",
+    "title": "JAPULSE 소개 | JAPULSE",
     "description": "JAPULSE는 일본 공항 교통과 당일치기 온천의 이용 조건을 비교하는 독립 여행 가이드입니다. 교통 운영사와 시설의 공개 자료를 확인해 여행자가 상황에 맞는 선택을 할 수 있도록 정리합니다.",
     "page_type": "WebPage"
   },
@@ -48,8 +48,8 @@
     "source": "about/",
     "language": "en",
     "url": "https://japulse.com/en/about/",
-    "source_title": "JAPAN NOW 소개 | JAPAN NOW",
-    "title": "About JAPAN NOW | JAPAN NOW",
+    "source_title": "JAPULSE 소개 | JAPULSE",
+    "title": "About JAPULSE | JAPULSE",
     "description": "JAPULSE is an independent travel guide comparing airport transfers and day-use onsen in Japan. We use published information from transport and facility operators to help you choose an option for your trip.",
     "page_type": "WebPage"
   },
@@ -57,8 +57,8 @@
     "source": "about/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/about/",
-    "source_title": "JAPAN NOW 소개 | JAPAN NOW",
-    "title": "关于 JAPAN NOW | JAPAN NOW",
+    "source_title": "JAPULSE 소개 | JAPULSE",
+    "title": "关于 JAPULSE | JAPULSE",
     "description": "JAPULSE 是独立旅行指南，为旅客比较日本机场交通和当天往返温泉的使用条件。我们整理交通运营方和设施公布的信息，帮助你按行程选择。",
     "page_type": "WebPage"
   },
@@ -66,8 +66,8 @@
     "source": "about/",
     "language": "ja",
     "url": "https://japulse.com/ja/about/",
-    "source_title": "JAPAN NOW 소개 | JAPAN NOW",
-    "title": "JAPAN NOW について | JAPAN NOW",
+    "source_title": "JAPULSE 소개 | JAPULSE",
+    "title": "JAPULSE について | JAPULSE",
     "description": "JAPULSEは、日本の空港アクセスと日帰り温泉の利用条件を比較する独立した旅行ガイドです。交通事業者や施設の公表資料をもとに、旅程に合う選択肢を整理しています。",
     "page_type": "WebPage"
   },
@@ -75,8 +75,8 @@
     "source": "contact/",
     "language": "ko",
     "url": "https://japulse.com/contact/",
-    "source_title": "문의 및 출처 정정 안내 | JAPAN NOW",
-    "title": "문의 및 출처 정정 안내 | JAPAN NOW",
+    "source_title": "문의 및 출처 정정 안내 | JAPULSE",
+    "title": "문의 및 출처 정정 안내 | JAPULSE",
     "description": "카메라 링크 오류, 방송 출처 및 권리 관련 정정 문의 방법을 안내합니다.",
     "page_type": "WebPage"
   },
@@ -84,8 +84,8 @@
     "source": "contact/",
     "language": "en",
     "url": "https://japulse.com/en/contact/",
-    "source_title": "문의 및 출처 정정 안내 | JAPAN NOW",
-    "title": "Contact JAPAN NOW | JAPAN NOW",
+    "source_title": "문의 및 출처 정정 안내 | JAPULSE",
+    "title": "Contact JAPULSE | JAPULSE",
     "description": "How to report a broken camera link, request a correction or send a site improvement suggestion.",
     "page_type": "WebPage"
   },
@@ -93,8 +93,8 @@
     "source": "contact/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/contact/",
-    "source_title": "문의 및 출처 정정 안내 | JAPAN NOW",
-    "title": "联系 JAPAN NOW | JAPAN NOW",
+    "source_title": "문의 및 출처 정정 안내 | JAPULSE",
+    "title": "联系 JAPULSE | JAPULSE",
     "description": "报告摄像头错误链接、纠正旅行信息或提出网站改善建议。",
     "page_type": "WebPage"
   },
@@ -102,8 +102,8 @@
     "source": "contact/",
     "language": "ja",
     "url": "https://japulse.com/ja/contact/",
-    "source_title": "문의 및 출처 정정 안내 | JAPAN NOW",
-    "title": "JAPAN NOW へのお問い合わせ | JAPAN NOW",
+    "source_title": "문의 및 출처 정정 안내 | JAPULSE",
+    "title": "JAPULSE へのお問い合わせ | JAPULSE",
     "description": "カメラのリンク切れ、観光案内の訂正や改善提案の連絡方法。",
     "page_type": "WebPage"
   },
@@ -111,62 +111,62 @@
     "source": "privacy/",
     "language": "ko",
     "url": "https://japulse.com/privacy/",
-    "source_title": "개인정보처리방침 | JAPAN NOW",
-    "title": "개인정보처리방침 | JAPAN NOW",
-    "description": "JAPAN NOW 사이트의 브라우저 저장 정보 및 외부 서비스 이용 안내입니다.",
+    "source_title": "개인정보처리방침 | JAPULSE",
+    "title": "개인정보처리방침 | JAPULSE",
+    "description": "JAPULSE 사이트의 브라우저 저장 정보 및 외부 서비스 이용 안내입니다.",
     "page_type": "WebPage"
   },
   {
     "source": "privacy/",
     "language": "en",
     "url": "https://japulse.com/en/privacy/",
-    "source_title": "개인정보처리방침 | JAPAN NOW",
-    "title": "Privacy policy | JAPAN NOW",
-    "description": "How JAPAN NOW handles information related to site visits, hosting and embedded videos.",
+    "source_title": "개인정보처리방침 | JAPULSE",
+    "title": "Privacy policy | JAPULSE",
+    "description": "How JAPULSE handles information related to site visits, hosting and embedded videos.",
     "page_type": "WebPage"
   },
   {
     "source": "privacy/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/privacy/",
-    "source_title": "개인정보처리방침 | JAPAN NOW",
-    "title": "隐私政策 | JAPAN NOW",
-    "description": "JAPAN NOW 网站访问、托管服务与第三方嵌入视频的隐私信息。",
+    "source_title": "개인정보처리방침 | JAPULSE",
+    "title": "隐私政策 | JAPULSE",
+    "description": "JAPULSE 网站访问、托管服务与第三方嵌入视频的隐私信息。",
     "page_type": "WebPage"
   },
   {
     "source": "privacy/",
     "language": "ja",
     "url": "https://japulse.com/ja/privacy/",
-    "source_title": "개인정보처리방침 | JAPAN NOW",
-    "title": "プライバシーポリシー | JAPAN NOW",
-    "description": "JAPAN NOW の利用、ホスティングおよび動画埋め込みに関するプライバシー情報。",
+    "source_title": "개인정보처리방침 | JAPULSE",
+    "title": "プライバシーポリシー | JAPULSE",
+    "description": "JAPULSE の利用、ホスティングおよび動画埋め込みに関するプライバシー情報。",
     "page_type": "WebPage"
   },
   {
     "source": "guides/where-to-watch/",
     "language": "ko",
     "url": "https://japulse.com/guides/where-to-watch/",
-    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPAN NOW",
-    "title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPAN NOW",
-    "description": "일본 라이브 카메라를 지역별로 찾고 실제 생방송인지 확인하는 방법 | JAPAN NOW 이용 가이드",
+    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPULSE",
+    "title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPULSE",
+    "description": "일본 라이브 카메라를 지역별로 찾고 실제 생방송인지 확인하는 방법 | JAPULSE 이용 가이드",
     "page_type": "Article"
   },
   {
     "source": "guides/where-to-watch/",
     "language": "en",
     "url": "https://japulse.com/en/guides/where-to-watch/",
-    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPAN NOW",
-    "title": "Where to watch Japan live cameras | JAPAN NOW",
-    "description": "How to find a public camera, confirm that the video is currently LIVE and watch Japanese city scenery on JAPAN NOW.",
+    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPULSE",
+    "title": "Where to watch Japan live cameras | JAPULSE",
+    "description": "How to find a public camera, confirm that the video is currently LIVE and watch Japanese city scenery on JAPULSE.",
     "page_type": "Article"
   },
   {
     "source": "guides/where-to-watch/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/guides/where-to-watch/",
-    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPAN NOW",
-    "title": "日本实时摄像头观看指南 | JAPAN NOW",
+    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPULSE",
+    "title": "日本实时摄像头观看指南 | JAPULSE",
     "description": "如何选择东京、大阪、京都等地的实时摄像头，在本站观看公开画面并核实直播状态。",
     "page_type": "Article"
   },
@@ -174,8 +174,8 @@
     "source": "guides/where-to-watch/",
     "language": "ja",
     "url": "https://japulse.com/ja/guides/where-to-watch/",
-    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPAN NOW",
-    "title": "日本のライブカメラを見る方法 | JAPAN NOW",
+    "source_title": "일본 실시간 카메라 어디서 보나요? 무료 라이브 사이트 이용법 | JAPULSE",
+    "title": "日本のライブカメラを見る方法 | JAPULSE",
     "description": "東京・大阪・京都などの公開カメラを選び、サイト内で再生して配信状況を確認する方法。",
     "page_type": "Article"
   },
@@ -183,17 +183,17 @@
     "source": "guides/travel-prep/",
     "language": "ko",
     "url": "https://japulse.com/guides/travel-prep/",
-    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPAN NOW",
-    "title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPAN NOW",
-    "description": "일본 여행 준비에 라이브 카메라를 참고하는 방법과 주의할 점 | JAPAN NOW 이용 가이드",
+    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPULSE",
+    "title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPULSE",
+    "description": "일본 여행 준비에 라이브 카메라를 참고하는 방법과 주의할 점 | JAPULSE 이용 가이드",
     "page_type": "Article"
   },
   {
     "source": "guides/travel-prep/",
     "language": "en",
     "url": "https://japulse.com/en/guides/travel-prep/",
-    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPAN NOW",
-    "title": "Japan travel planning with live cameras | JAPAN NOW",
+    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPULSE",
+    "title": "Japan travel planning with live cameras | JAPULSE",
     "description": "Practical steps for planning a visit to Tokyo, Osaka, Kyoto and other Japanese destinations, with cameras as supporting information.",
     "page_type": "Article"
   },
@@ -201,8 +201,8 @@
     "source": "guides/travel-prep/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/guides/travel-prep/",
-    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPAN NOW",
-    "title": "使用实时摄像头准备日本旅行 | JAPAN NOW",
+    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPULSE",
+    "title": "使用实时摄像头准备日本旅行 | JAPULSE",
     "description": "通过公开摄像头参考日本街景，同时确认交通、景点、美食与天气信息。",
     "page_type": "Article"
   },
@@ -210,262 +210,10 @@
     "source": "guides/travel-prep/",
     "language": "ja",
     "url": "https://japulse.com/ja/guides/travel-prep/",
-    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPAN NOW",
-    "title": "ライブカメラを使った旅行の準備 | JAPAN NOW",
+    "source_title": "일본 여행 전 실시간 카메라 활용법: 날씨와 거리 분위기 확인 | JAPULSE",
+    "title": "ライブカメラを使った旅行の準備 | JAPULSE",
     "description": "街の映像を参考に、交通・観光名所・グルメ・天気を確認して旅行を計画するヒント。",
     "page_type": "Article"
-  },
-  {
-    "source": "guides/camera-troubleshooting/",
-    "language": "ko",
-    "url": "https://japulse.com/guides/camera-troubleshooting/",
-    "source_title": "일본 라이브 카메라가 안 나올 때: 유튜브 재생 오류 해결 | JAPAN NOW",
-    "title": "일본 라이브 카메라가 안 나올 때: 유튜브 재생 오류 해결 | JAPAN NOW",
-    "description": "일본 실시간 카메라 검은 화면, 방송 종료, 외부 사이트 재생 제한 확인 방법 | JAPAN NOW 이용 가이드",
-    "page_type": "Article"
-  },
-  {
-    "source": "guides/camera-troubleshooting/",
-    "language": "en",
-    "url": "https://japulse.com/en/guides/camera-troubleshooting/",
-    "source_title": "일본 라이브 카메라가 안 나올 때: 유튜브 재생 오류 해결 | JAPAN NOW",
-    "title": "Why Japan live cameras may not play | JAPAN NOW",
-    "description": "Solutions for unavailable livestreams, restricted YouTube embeds, buffering and stopped cameras.",
-    "page_type": "Article"
-  },
-  {
-    "source": "guides/camera-troubleshooting/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/guides/camera-troubleshooting/",
-    "source_title": "일본 라이브 카메라가 안 나올 때: 유튜브 재생 오류 해결 | JAPAN NOW",
-    "title": "日本实时摄像头无法播放怎么办 | JAPAN NOW",
-    "description": "针对日本摄像头无法播放、直播结束、YouTube 嵌入限制和黑屏的处理方法。",
-    "page_type": "Article"
-  },
-  {
-    "source": "guides/camera-troubleshooting/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/guides/camera-troubleshooting/",
-    "source_title": "일본 라이브 카메라가 안 나올 때: 유튜브 재생 오류 해결 | JAPAN NOW",
-    "title": "ライブカメラの映像が再生できないとき | JAPAN NOW",
-    "description": "ライブ配信終了、YouTube の埋め込み制限、黒い画面や動画エラーの対処法。",
-    "page_type": "Article"
-  },
-  {
-    "source": "regions/tokyo/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/tokyo/",
-    "source_title": "도쿄 실시간 카메라 모음 | 시부야·신주쿠·아사쿠사 | JAPULSE",
-    "title": "도쿄 실시간 카메라 모음 | 시부야·신주쿠·아사쿠사 | JAPULSE",
-    "description": "도쿄 시부야 스크램블, 신주쿠 가부키초, 아사쿠사 센소지의 공개 라이브카메라 원본과 여행 안내를 모았습니다. 실시간 송출 여부는 제공자에서 확인하세요.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/tokyo/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/tokyo/",
-    "source_title": "도쿄 실시간 카메라 모음 | 시부야·신주쿠·아사쿠사 | JAPULSE",
-    "title": "Tokyo live cameras: Shibuya, Shinjuku & Asakusa | JAPULSE",
-    "description": "Browse public camera guides for Shibuya Crossing, Kabukicho and Sensoji. Check original broadcasts and local travel tips; current live status depends on the provider.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/tokyo/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/tokyo/",
-    "source_title": "도쿄 실시간 카메라 모음 | 시부야·신주쿠·아사쿠사 | JAPULSE",
-    "title": "东京实时摄像头｜涩谷、新宿与浅草 | JAPULSE",
-    "description": "汇集涩谷十字路口、新宿歌舞伎町和浅草寺的公开摄像头来源与旅行指南。是否正在直播请以原发布方为准。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/tokyo/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/tokyo/",
-    "source_title": "도쿄 실시간 카메라 모음 | 시부야·신주쿠·아사쿠사 | JAPULSE",
-    "title": "東京ライブカメラ｜渋谷・新宿・浅草 | JAPULSE",
-    "description": "渋谷スクランブル交差点、新宿歌舞伎町、浅草寺の公開カメラと旅行情報をまとめて確認。現在の配信状況は各配信元でご確認ください。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/osaka/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/osaka/",
-    "source_title": "오사카 실시간 카메라 모음 | 도톤보리·도심 야경 | JAPULSE",
-    "title": "오사카 실시간 카메라 모음 | 도톤보리·도심 야경 | JAPULSE",
-    "description": "오사카 도톤보리 글리코 거리와 오사카 도심의 공개 카메라를 비교하세요. 일본 여행 전 거리 풍경과 날씨 예보를 살펴보고 원본 방송 상태를 확인할 수 있습니다.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/osaka/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/osaka/",
-    "source_title": "오사카 실시간 카메라 모음 | 도톤보리·도심 야경 | JAPULSE",
-    "title": "Osaka live cameras: Dotonbori & city skyline | JAPULSE",
-    "description": "Compare public camera views of Dotonbori and the Osaka skyline, with original video sources and travel tips. Confirm current broadcast status with each provider.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/osaka/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/osaka/",
-    "source_title": "오사카 실시간 카메라 모음 | 도톤보리·도심 야경 | JAPULSE",
-    "title": "大阪实时摄像头｜道顿堀与城市夜景 | JAPULSE",
-    "description": "比较道顿堀与大阪城市天际线的公开摄像头，查看原视频来源及旅行提示。当前直播状态以提供方为准。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/osaka/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/osaka/",
-    "source_title": "오사카 실시간 카메라 모음 | 도톤보리·도심 야경 | JAPULSE",
-    "title": "大阪ライブカメラ｜道頓堀・街の夜景 | JAPULSE",
-    "description": "道頓堀と大阪の街並みを公開カメラで比較。配信元と旅行情報を案内し、現在の配信状況は提供元で確認できます。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyoto/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/kyoto/",
-    "source_title": "교토 라이브 카메라 모음 | JAPAN NOW",
-    "title": "교토 라이브 카메라 모음 | JAPAN NOW",
-    "description": "아라시야마 대나무숲 카메라 정보를 통해 교토 여행 전 현지 산책로 주변의 모습을 확인하세요. 방송은 제공자 사정에 따라 달라질 수 있습니다.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyoto/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/kyoto/",
-    "source_title": "교토 라이브 카메라 모음 | JAPAN NOW",
-    "title": "Kyoto live cameras: Arashiyama & bamboo grove | JAPULSE",
-    "description": "Find the Arashiyama public camera guide, bamboo grove travel tips and original video source. Confirm current broadcast status before planning a visit.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyoto/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/kyoto/",
-    "source_title": "교토 라이브 카메라 모음 | JAPAN NOW",
-    "title": "京都实时摄像头｜岚山与竹林 | JAPULSE",
-    "description": "查找岚山竹林公开摄像头指南、旅行提示与原视频来源。到访前请向提供方确认当前直播状态。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyoto/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/kyoto/",
-    "source_title": "교토 라이브 카메라 모음 | JAPAN NOW",
-    "title": "京都ライブカメラ｜嵐山・竹林 | JAPULSE",
-    "description": "嵐山・竹林の公開カメラ案内と旅行のヒント、映像の配信元を確認。訪問前に現在の配信状況を提供元でご確認ください。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/fuji/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/fuji/",
-    "source_title": "후지산 실시간 카메라 모음 | JAPAN NOW",
-    "title": "후지산 실시간 카메라 모음 | JAPAN NOW",
-    "description": "가와구치호 부근에서 후지산의 시야가 어떤지 영상으로 참고해 보세요. 구름 상태는 빠르게 변할 수 있습니다. 방송은 제공자 사정에 따라 달라질 수 있습니다.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/fuji/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/fuji/",
-    "source_title": "후지산 실시간 카메라 모음 | JAPAN NOW",
-    "title": "Mt Fuji live cameras: Lake Kawaguchiko & visibility | JAPULSE",
-    "description": "Check the Lake Kawaguchiko camera guide for views of Mount Fuji, weather and visibility tips. Clouds can obscure the mountain; verify current broadcast status at the source.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/fuji/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/fuji/",
-    "source_title": "후지산 실시간 카메라 모음 | JAPAN NOW",
-    "title": "富士山实时摄像头｜河口湖、天气与能见度 | JAPULSE",
-    "description": "查看河口湖富士山摄像头指南及天气、能见度提示。山体可能被云遮挡，当前直播状态请以原来源为准。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/fuji/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/fuji/",
-    "source_title": "후지산 실시간 카메라 모음 | JAPAN NOW",
-    "title": "富士山ライブカメラ｜河口湖・天気と見え方 | JAPULSE",
-    "description": "河口湖から富士山を望むカメラ案内と天気・視界の確認方法。雲で見えない場合もあり、配信状況は提供元でご確認ください。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/hokkaido/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/hokkaido/",
-    "source_title": "홋카이도 삿포로 라이브 카메라 | JAPAN NOW",
-    "title": "홋카이도 삿포로 라이브 카메라 | JAPAN NOW",
-    "description": "삿포로 TV타워와 오도리 공원 주변 영상을 통해 홋카이도 중심 도시의 계절감을 살펴보세요. 방송은 제공자 사정에 따라 달라질 수 있습니다.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/hokkaido/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/hokkaido/",
-    "source_title": "홋카이도 삿포로 라이브 카메라 | JAPAN NOW",
-    "title": "Sapporo live cameras: Odori Park, Hokkaido | JAPULSE",
-    "description": "Find the public camera guide for Sapporo Odori Park near the TV Tower, seasonal scenery and travel tips. Check current broadcasts and winter conditions before visiting.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/hokkaido/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/hokkaido/",
-    "source_title": "홋카이도 삿포로 라이브 카메라 | JAPAN NOW",
-    "title": "札幌实时摄像头｜北海道大通公园 | JAPULSE",
-    "description": "查看札幌电视塔、大通公园周边的公开摄像头指南、季节景观与旅行提示。出发前请确认直播状态及冬季情况。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/hokkaido/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/hokkaido/",
-    "source_title": "홋카이도 삿포로 라이브 카메라 | JAPAN NOW",
-    "title": "札幌ライブカメラ｜北海道・大通公園 | JAPULSE",
-    "description": "札幌テレビ塔・大通公園周辺の公開カメラ案内、季節の風景と旅行情報。訪問前に配信状況と冬の現地情報をご確認ください。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyushu/",
-    "language": "ko",
-    "url": "https://japulse.com/regions/kyushu/",
-    "source_title": "후쿠오카·오키나와 실시간 카메라 | JAPAN NOW",
-    "title": "후쿠오카·오키나와 실시간 카메라 | JAPAN NOW",
-    "description": "후쿠오카 하카타역의 도심 모습, 오키나와 해변과 나가사키 이키섬의 해안 풍경을 모았습니다. 방송은 제공자 사정에 따라 달라질 수 있습니다.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyushu/",
-    "language": "en",
-    "url": "https://japulse.com/en/regions/kyushu/",
-    "source_title": "후쿠오카·오키나와 실시간 카메라 | JAPAN NOW",
-    "title": "Fukuoka & Okinawa live cameras: Hakata, Bise & Iki | JAPULSE",
-    "description": "Browse public camera guides for Hakata Station, Bise Coast and Kojima Shrine on Iki Island. These are separate destinations; verify current broadcasts and transport plans.",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyushu/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/regions/kyushu/",
-    "source_title": "후쿠오카·오키나와 실시간 카메라 | JAPAN NOW",
-    "title": "福冈与冲绳实时摄像头｜博多、备濑与壹岐 | JAPULSE",
-    "description": "汇集博多站、冲绳备濑海岸和壹岐小岛神社的公开摄像头指南。各地为不同目的地，请分别确认直播状态与交通。",
-    "page_type": "CollectionPage"
-  },
-  {
-    "source": "regions/kyushu/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/regions/kyushu/",
-    "source_title": "후쿠오카·오키나와 실시간 카메라 | JAPAN NOW",
-    "title": "福岡・沖縄ライブカメラ｜博多駅・備瀬・壱岐 | JAPULSE",
-    "description": "博多駅、沖縄備瀬、壱岐の小島神社の公開カメラと旅行情報。別々の目的地のため、配信状況と交通を個別に確認してください。",
-    "page_type": "CollectionPage"
   },
   {
     "source": "cameras/shibuya/",
@@ -795,8 +543,8 @@
     "source": "cameras/okinawa/",
     "language": "ko",
     "url": "https://japulse.com/cameras/okinawa/",
-    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
+    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
     "description": "오키나와 비세 해변 일본 라이브 카메라 안내. 원본 YouTube 영상 및 출처와 주변 여행 팁, 실시간 송출 확인 방법을 함께 제공합니다.",
     "page_type": "WebPage"
   },
@@ -804,8 +552,8 @@
     "source": "cameras/okinawa/",
     "language": "en",
     "url": "https://japulse.com/en/cameras/okinawa/",
-    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "Bise Coast, Okinawa — Japan live cameras | JAPAN NOW",
+    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "Bise Coast, Okinawa — Japan live cameras | JAPULSE",
     "description": "Bise Coast on Okinawa's Motobu Peninsula offers ocean views; marine safety warnings require official sources.",
     "page_type": "WebPage"
   },
@@ -813,8 +561,8 @@
     "source": "cameras/okinawa/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/cameras/okinawa/",
-    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "冲绳备濑海岸 — 日本实时摄像头 | JAPAN NOW",
+    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "冲绳备濑海岸 — 日本实时摄像头 | JAPULSE",
     "description": "冲绳备濑海岸拥有海景，出海安全信息应以官方预警为准。",
     "page_type": "WebPage"
   },
@@ -822,8 +570,8 @@
     "source": "cameras/okinawa/",
     "language": "ja",
     "url": "https://japulse.com/ja/cameras/okinawa/",
-    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "沖縄・備瀬海岸 — 日本のライブカメラ | JAPAN NOW",
+    "source_title": "오키나와 비세 해변 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "沖縄・備瀬海岸 — 日本のライブカメラ | JAPULSE",
     "description": "沖縄・備瀬の海岸は海辺の景色で知られます。海の安全情報は公式発表をご確認ください。",
     "page_type": "WebPage"
   },
@@ -831,8 +579,8 @@
     "source": "cameras/iki/",
     "language": "ko",
     "url": "https://japulse.com/cameras/iki/",
-    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
+    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
     "description": "이키섬 코지마 신사 일본 라이브 카메라 안내. 원본 YouTube 영상 및 출처와 주변 여행 팁, 실시간 송출 확인 방법을 함께 제공합니다.",
     "page_type": "WebPage"
   },
@@ -840,8 +588,8 @@
     "source": "cameras/iki/",
     "language": "en",
     "url": "https://japulse.com/en/cameras/iki/",
-    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "Kojima Shrine, Iki Island — Japan live cameras | JAPAN NOW",
+    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "Kojima Shrine, Iki Island — Japan live cameras | JAPULSE",
     "description": "Kojima Shrine on Iki Island sits by a tidal shoreline. Check local access and tide guidance before visiting.",
     "page_type": "WebPage"
   },
@@ -849,8 +597,8 @@
     "source": "cameras/iki/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/cameras/iki/",
-    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "壹岐岛小岛神社 — 日本实时摄像头 | JAPAN NOW",
+    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "壹岐岛小岛神社 — 日本实时摄像头 | JAPULSE",
     "description": "壹岐岛小岛神社的沿海通道受潮汐影响，参观前应确认当地通行信息。",
     "page_type": "WebPage"
   },
@@ -858,8 +606,8 @@
     "source": "cameras/iki/",
     "language": "ja",
     "url": "https://japulse.com/ja/cameras/iki/",
-    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPAN NOW",
-    "title": "壱岐・小島神社 — 日本のライブカメラ | JAPAN NOW",
+    "source_title": "나가사키 이키섬 코지마 신사 라이브 카메라 | 원본 영상·현지 여행 정보 | JAPULSE",
+    "title": "壱岐・小島神社 — 日本のライブカメラ | JAPULSE",
     "description": "壱岐島の小島神社周辺は潮位によって通行条件が変化します。事前に地域の案内をご確認ください。",
     "page_type": "WebPage"
   },
@@ -1089,66 +837,12 @@
     "page_type": "WebPage"
   },
   {
-    "source": "season/cherry-blossoms/tokyo/",
-    "language": "ko",
-    "url": "https://japulse.com/season/cherry-blossoms/tokyo/",
-    "source_title": "도쿄 벚꽃 여행 가이드 | JAPULSE",
-    "title": "도쿄 벚꽃 여행 가이드 | JAPULSE",
-    "description": "도쿄 벚꽃 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/kyoto/",
-    "language": "ko",
-    "url": "https://japulse.com/season/cherry-blossoms/kyoto/",
-    "source_title": "교토 벚꽃 여행 가이드 | JAPULSE",
-    "title": "교토 벚꽃 여행 가이드 | JAPULSE",
-    "description": "교토 벚꽃 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/osaka/",
-    "language": "ko",
-    "url": "https://japulse.com/season/cherry-blossoms/osaka/",
-    "source_title": "오사카 벚꽃 여행 가이드 | JAPULSE",
-    "title": "오사카 벚꽃 여행 가이드 | JAPULSE",
-    "description": "오사카 벚꽃 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/sapporo/",
-    "language": "ko",
-    "url": "https://japulse.com/season/cherry-blossoms/sapporo/",
-    "source_title": "삿포로 벚꽃 여행 가이드 | JAPULSE",
-    "title": "삿포로 벚꽃 여행 가이드 | JAPULSE",
-    "description": "삿포로 벚꽃 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "season/winter/tokyo/",
     "language": "ko",
     "url": "https://japulse.com/season/winter/tokyo/",
     "source_title": "도쿄 겨울 여행 가이드 | JAPULSE",
     "title": "도쿄 겨울 여행 가이드 | JAPULSE",
     "description": "도쿄 겨울 여행 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/kyoto/",
-    "language": "ko",
-    "url": "https://japulse.com/season/winter/kyoto/",
-    "source_title": "교토 겨울 여행 가이드 | JAPULSE",
-    "title": "교토 겨울 여행 가이드 | JAPULSE",
-    "description": "교토 겨울 여행 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/osaka/",
-    "language": "ko",
-    "url": "https://japulse.com/season/winter/osaka/",
-    "source_title": "오사카 겨울 여행 가이드 | JAPULSE",
-    "title": "오사카 겨울 여행 가이드 | JAPULSE",
-    "description": "오사카 겨울 여행 명소, 방문 전 확인할 계절 정보와 여행 동선. 날씨와 공개 카메라, 공식 관광정보 링크를 확인하세요.",
     "page_type": "WebPage"
   },
   {
@@ -1206,24 +900,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/noboribetsu/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/noboribetsu/",
-    "source_title": "노보리베쓰 온천 입욕료·당일치기·지옥계곡 | JAPULSE",
-    "title": "노보리베쓰 온천 입욕료·당일치기·지옥계곡 | JAPULSE",
-    "description": "노보리베쓰 온천 당일치기 시설 이용료와 지옥계곡 관광, 노보리베쓰역에서 온천마을로 가는 교통편을 정리했습니다.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/jozankei/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/jozankei/",
-    "source_title": "조잔케이 온천 당일치기·요금·삿포로 교통 | JAPULSE",
-    "title": "조잔케이 온천 당일치기·요금·삿포로 교통 | JAPULSE",
-    "description": "삿포로 근교 조잔케이 온천의 호헤이쿄 온천·유노하나 입욕료, 당일치기 이용 조건과 버스 이동 방법을 비교하세요.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/kinosaki/",
     "language": "ko",
     "url": "https://japulse.com/onsen/kinosaki/",
@@ -1242,24 +918,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/gero/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/gero/",
-    "source_title": "게로온천 당일치기 입욕료·영업시간 | 게로 여행 | JAPULSE",
-    "title": "게로온천 당일치기 입욕료·영업시간 | 게로 여행 | JAPULSE",
-    "description": "게로온천 쿠아가든·시라사기노유의 당일치기 입욕료, 운영시간, 정기휴무, 게로역에서 이동 방법을 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/ginzan/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/ginzan/",
-    "source_title": "긴잔 온천 당일치기 입욕료·겨울 여행·교통 | JAPULSE",
-    "title": "긴잔 온천 당일치기 입욕료·겨울 여행·교통 | JAPULSE",
-    "description": "긴잔 온천 시로가네유 당일치기 입욕 정보와 목조 료칸 거리, 겨울 방문 시 주의사항 및 찾아가는 방법을 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/dogo/",
     "language": "ko",
     "url": "https://japulse.com/onsen/dogo/",
@@ -1275,33 +933,6 @@
     "source_title": "아타미 온천 당일치기·Fuua 요금·도쿄 교통 | JAPULSE",
     "title": "아타미 온천 당일치기·Fuua 요금·도쿄 교통 | JAPULSE",
     "description": "아타미 오션 스파 Fuua의 당일치기 이용 조건과 시간대별 요금 확인 방법, 아타미 해안 관광과 도쿄에서 가는 방법을 알아보세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kaga/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/kaga/",
-    "source_title": "가가 온천 야마시로 소유 입욕료·교통 | JAPULSE",
-    "title": "가가 온천 야마시로 소유 입욕료·교통 | JAPULSE",
-    "description": "가가 야마시로 온천 소유의 입욕료와 이용 조건, 야마시로·야마나카 온천 거리 및 가가 지역 교통 정보를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/shibu/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/shibu/",
-    "source_title": "시부 온천 오유 당일치기·입욕료·외탕 안내 | JAPULSE",
-    "title": "시부 온천 오유 당일치기·입욕료·외탕 안내 | JAPULSE",
-    "description": "시부 온천 오유의 당일치기 이용 조건과 입욕료, 전통 온천 골목, 유다나카역에서 시부온천으로 이동하는 방법을 정리했습니다.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kinugawa/",
-    "language": "ko",
-    "url": "https://japulse.com/onsen/kinugawa/",
-    "source_title": "기누가와 온천 무료 족욕·닛코 교통·여행 | JAPULSE",
-    "title": "기누가와 온천 무료 족욕·닛코 교통·여행 | JAPULSE",
-    "description": "기누가와 온천의 무료 족욕 기누코노유 이용 정보, 강변 여행과 닛코에서 이동하는 방법을 알아보세요. 족욕과 입욕 시설은 구분합니다.",
     "page_type": "WebPage"
   },
   {
@@ -1392,78 +1023,6 @@
     "source_title": "교토→아라시야마 JR 사가노선·한큐·란덴 비교 | JAPULSE MOVE",
     "title": "교토→아라시야마 JR 사가노선·한큐·란덴 비교 | JAPULSE MOVE",
     "description": "교토역에서 사가아라시야마역 JR 사가노선, 교토 가와라마치에서 한큐 환승, 란덴 노선과 도게쓰교 도보 동선.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-shinjuku/",
-    "language": "ko",
-    "url": "https://japulse.com/move/narita-shinjuku/",
-    "source_title": "나리타공항에서 신주쿠 가는 법 | JAPULSE MOVE",
-    "title": "나리타공항에서 신주쿠 가는 법 | JAPULSE MOVE",
-    "description": "나리타공항에서 신주쿠 가는 법 · JR 나리타 익스프레스 N'EX 교통비, 소요시간, 공항역 위치, 지도 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-shinagawa/",
-    "language": "ko",
-    "url": "https://japulse.com/move/haneda-shinagawa/",
-    "source_title": "하네다공항에서 시나가와 가는 법 | JAPULSE MOVE",
-    "title": "하네다공항에서 시나가와 가는 법 | JAPULSE MOVE",
-    "description": "하네다공항에서 시나가와 가는 법 · 게이큐 전철 교통비, 소요시간, 공항역 위치, 지도 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-namba/",
-    "language": "ko",
-    "url": "https://japulse.com/move/kansai-namba/",
-    "source_title": "간사이공항에서 난바 가는 법 | JAPULSE MOVE",
-    "title": "간사이공항에서 난바 가는 법 | JAPULSE MOVE",
-    "description": "간사이공항에서 난바 가는 법 · 난카이 라피트 / 공항급행 교통비, 소요시간, 공항역 위치, 지도 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-ueno/",
-    "language": "ko",
-    "url": "https://japulse.com/move/narita-ueno/",
-    "source_title": "나리타공항에서 우에노 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "나리타공항에서 우에노 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "description": "나리타공항에서 우에노 가는 법 | 게이세이 스카이라이너 이용 시간·운임·터미널·역 위치·공식 시간표와 지도 길찾기 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-hamamatsucho/",
-    "language": "ko",
-    "url": "https://japulse.com/move/haneda-hamamatsucho/",
-    "source_title": "하네다공항에서 하마마쓰초 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "하네다공항에서 하마마쓰초 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "description": "하네다공항에서 하마마쓰초 가는 법 | 도쿄 모노레일 이용 시간·운임·터미널·역 위치·공식 시간표와 지도 길찾기 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-kyoto/",
-    "language": "ko",
-    "url": "https://japulse.com/move/kansai-kyoto/",
-    "source_title": "간사이공항에서 교토 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "간사이공항에서 교토 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "description": "간사이공항에서 교토 가는 법 | JR 특급 하루카 이용 시간·운임·터미널·역 위치·공식 시간표와 지도 길찾기 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-shin-osaka/",
-    "language": "ko",
-    "url": "https://japulse.com/move/kansai-shin-osaka/",
-    "source_title": "간사이공항에서 신오사카 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "간사이공항에서 신오사카 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "description": "간사이공항에서 신오사카 가는 법 | JR 특급 하루카 이용 시간·운임·터미널·역 위치·공식 시간표와 지도 길찾기 안내",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/new-chitose-sapporo/",
-    "language": "ko",
-    "url": "https://japulse.com/move/new-chitose-sapporo/",
-    "source_title": "신치토세공항에서 삿포로 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "신치토세공항에서 삿포로 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "description": "신치토세공항에서 삿포로 가는 법 | JR 쾌속 에어포트 이용 시간·운임·터미널·역 위치·공식 시간표와 지도 길찾기 안내",
     "page_type": "WebPage"
   },
   {
@@ -1629,78 +1188,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "move/narita-shinjuku/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/narita-shinjuku/",
-    "source_title": "나리타공항에서 신주쿠 가는 법 | JAPULSE MOVE",
-    "title": "Narita Airport → Shinjuku: time, fares & transfers | JAPULSE",
-    "description": "Narita Airport → Shinjuku. Route and station information: Narita Express (N'EX). Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-shinagawa/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/haneda-shinagawa/",
-    "source_title": "하네다공항에서 시나가와 가는 법 | JAPULSE MOVE",
-    "title": "Haneda Airport → Shinagawa: time, fares & transfers | JAPULSE",
-    "description": "Haneda Airport → Shinagawa. Route and station information: Keikyu Railway. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-namba/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/kansai-namba/",
-    "source_title": "간사이공항에서 난바 가는 법 | JAPULSE MOVE",
-    "title": "Kansai Airport → Namba: time, fares & transfers | JAPULSE",
-    "description": "Kansai Airport → Namba. Route and station information: Nankai Rapi:t / Airport Express. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-ueno/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/narita-ueno/",
-    "source_title": "나리타공항에서 우에노 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "Narita Airport → Ueno: time, fares & transfers | JAPULSE",
-    "description": "Narita Airport → Ueno. Route and station information: Keisei Skyliner. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-hamamatsucho/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/haneda-hamamatsucho/",
-    "source_title": "하네다공항에서 하마마쓰초 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "Haneda Airport → Hamamatsucho: time, fares & transfers | JAPULSE",
-    "description": "Haneda Airport → Hamamatsucho. Route and station information: Tokyo Monorail. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-kyoto/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/kansai-kyoto/",
-    "source_title": "간사이공항에서 교토 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "Kansai Airport → Kyoto: time, fares & transfers | JAPULSE",
-    "description": "Kansai Airport → Kyoto. Route and station information: JR Haruka Limited Express. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-shin-osaka/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/kansai-shin-osaka/",
-    "source_title": "간사이공항에서 신오사카 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "Kansai Airport → Shin-Osaka: time, fares & transfers | JAPULSE",
-    "description": "Kansai Airport → Shin-Osaka. Route and station information: JR Haruka Limited Express. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/new-chitose-sapporo/",
-    "language": "en",
-    "url": "https://japulse.com/en/move/new-chitose-sapporo/",
-    "source_title": "신치토세공항에서 삿포로 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "New Chitose Airport → Sapporo: time, fares & transfers | JAPULSE",
-    "description": "New Chitose Airport → Sapporo. Route and station information: JR Rapid Airport. Current timetables, ticket types and fares are shown by the official operator; do not rely on older prices. Compare travel time, fares and transfers using official operator links and map directions.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "move/tokyo-hakone/",
     "language": "ja",
     "url": "https://japulse.com/ja/move/tokyo-hakone/",
@@ -1779,78 +1266,6 @@
     "source_title": "교토→아라시야마 JR 사가노선·한큐·란덴 비교 | JAPULSE MOVE",
     "title": "京都 → 嵐山の行き方｜所要時間・運賃・乗り換え | JAPULSE",
     "description": "京都 → 嵐山の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-shinjuku/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/narita-shinjuku/",
-    "source_title": "나리타공항에서 신주쿠 가는 법 | JAPULSE MOVE",
-    "title": "成田空港 → 新宿の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "成田空港 → 新宿の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-shinagawa/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/haneda-shinagawa/",
-    "source_title": "하네다공항에서 시나가와 가는 법 | JAPULSE MOVE",
-    "title": "羽田空港 → 品川の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "羽田空港 → 品川の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-namba/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/kansai-namba/",
-    "source_title": "간사이공항에서 난바 가는 법 | JAPULSE MOVE",
-    "title": "関西空港 → 難波の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "関西空港 → 難波の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-ueno/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/narita-ueno/",
-    "source_title": "나리타공항에서 우에노 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "成田空港 → 上野の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "成田空港 → 上野の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-hamamatsucho/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/haneda-hamamatsucho/",
-    "source_title": "하네다공항에서 하마마쓰초 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "羽田空港 → 浜松町の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "羽田空港 → 浜松町の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-kyoto/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/kansai-kyoto/",
-    "source_title": "간사이공항에서 교토 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "関西空港 → 京都の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "関西空港 → 京都の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-shin-osaka/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/kansai-shin-osaka/",
-    "source_title": "간사이공항에서 신오사카 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "関西空港 → 新大阪の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "関西空港 → 新大阪の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/new-chitose-sapporo/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/move/new-chitose-sapporo/",
-    "source_title": "신치토세공항에서 삿포로 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "新千歳空港 → 札幌の行き方｜所要時間・運賃・乗り換え | JAPULSE",
-    "description": "新千歳空港 → 札幌の交通機関・出発駅・到着駅・公式時刻表と運賃。 所要時間・運賃・乗り換えを比較し、公式案内と地図で当日の移動をご確認ください。",
     "page_type": "WebPage"
   },
   {
@@ -1935,78 +1350,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "move/narita-shinjuku/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/narita-shinjuku/",
-    "source_title": "나리타공항에서 신주쿠 가는 법 | JAPULSE MOVE",
-    "title": "成田机场 → 新宿怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "成田机场 → 新宿的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-shinagawa/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/haneda-shinagawa/",
-    "source_title": "하네다공항에서 시나가와 가는 법 | JAPULSE MOVE",
-    "title": "羽田机场 → 品川怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "羽田机场 → 品川的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-namba/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/kansai-namba/",
-    "source_title": "간사이공항에서 난바 가는 법 | JAPULSE MOVE",
-    "title": "关西机场 → 难波怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "关西机场 → 难波的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/narita-ueno/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/narita-ueno/",
-    "source_title": "나리타공항에서 우에노 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "成田机场 → 上野怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "成田机场 → 上野的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/haneda-hamamatsucho/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/haneda-hamamatsucho/",
-    "source_title": "하네다공항에서 하마마쓰초 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "羽田机场 → 滨松町怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "羽田机场 → 滨松町的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-kyoto/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/kansai-kyoto/",
-    "source_title": "간사이공항에서 교토 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "关西机场 → 京都怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "关西机场 → 京都的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/kansai-shin-osaka/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/kansai-shin-osaka/",
-    "source_title": "간사이공항에서 신오사카 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "关西机场 → 新大阪怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "关西机场 → 新大阪的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "move/new-chitose-sapporo/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/move/new-chitose-sapporo/",
-    "source_title": "신치토세공항에서 삿포로 가는 법 | 시간·요금·환승 · JAPULSE MOVE",
-    "title": "新千岁机场 → 札幌怎么去｜时间、票价与换乘 | JAPULSE",
-    "description": "新千岁机场 → 札幌的出发车站、到达车站、换乘方式及官方时刻表与票价链接。 比较所需时间、票价与换乘，通过官方来源与地图确认当天行程。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "season/autumn/tokyo/",
     "language": "en",
     "url": "https://japulse.com/en/season/autumn/tokyo/",
@@ -2043,66 +1386,12 @@
     "page_type": "WebPage"
   },
   {
-    "source": "season/cherry-blossoms/tokyo/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/cherry-blossoms/tokyo/",
-    "source_title": "도쿄 벚꽃 여행 가이드 | JAPULSE",
-    "title": "Tokyo Cherry blossoms · seasonal travel guide | JAPULSE",
-    "description": "Tokyo Cherry blossoms · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/kyoto/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/cherry-blossoms/kyoto/",
-    "source_title": "교토 벚꽃 여행 가이드 | JAPULSE",
-    "title": "Kyoto Cherry blossoms · seasonal travel guide | JAPULSE",
-    "description": "Kyoto Cherry blossoms · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/osaka/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/cherry-blossoms/osaka/",
-    "source_title": "오사카 벚꽃 여행 가이드 | JAPULSE",
-    "title": "Osaka Cherry blossoms · seasonal travel guide | JAPULSE",
-    "description": "Osaka Cherry blossoms · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/sapporo/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/cherry-blossoms/sapporo/",
-    "source_title": "삿포로 벚꽃 여행 가이드 | JAPULSE",
-    "title": "Sapporo Cherry blossoms · seasonal travel guide | JAPULSE",
-    "description": "Sapporo Cherry blossoms · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "season/winter/tokyo/",
     "language": "en",
     "url": "https://japulse.com/en/season/winter/tokyo/",
     "source_title": "도쿄 겨울 여행 가이드 | JAPULSE",
     "title": "Tokyo Winter scenery · seasonal travel guide | JAPULSE",
     "description": "Tokyo Winter scenery · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/kyoto/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/winter/kyoto/",
-    "source_title": "교토 겨울 여행 가이드 | JAPULSE",
-    "title": "Kyoto Winter scenery · seasonal travel guide | JAPULSE",
-    "description": "Kyoto Winter scenery · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/osaka/",
-    "language": "en",
-    "url": "https://japulse.com/en/season/winter/osaka/",
-    "source_title": "오사카 겨울 여행 가이드 | JAPULSE",
-    "title": "Osaka Winter scenery · seasonal travel guide | JAPULSE",
-    "description": "Osaka Winter scenery · seasonal travel guide. Seasonal conditions vary by year and altitude. Verify current bloom, foliage or snow conditions, weather and public transport before visiting.",
     "page_type": "WebPage"
   },
   {
@@ -2151,24 +1440,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/noboribetsu/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/noboribetsu/",
-    "source_title": "노보리베쓰 온천 입욕료·당일치기·지옥계곡 | JAPULSE",
-    "title": "Noboribetsu onsen: Day-use fees & Jigokudani travel | JAPULSE",
-    "description": "Noboribetsu: Day-use fees & Jigokudani travel. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/jozankei/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/jozankei/",
-    "source_title": "조잔케이 온천 당일치기·요금·삿포로 교통 | JAPULSE",
-    "title": "Jozankei onsen: Day-use fees & access from Sapporo | JAPULSE",
-    "description": "Jozankei: Day-use fees & access from Sapporo. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/kinosaki/",
     "language": "en",
     "url": "https://japulse.com/en/onsen/kinosaki/",
@@ -2184,24 +1455,6 @@
     "source_title": "아리마 온천 킨노유·긴노유 요금·운영 확인 | JAPULSE",
     "title": "Arima onsen: Kin no Yu & Gin no Yu fees and opening information | JAPULSE",
     "description": "Arima: Kin no Yu & Gin no Yu fees and opening information. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/gero/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/gero/",
-    "source_title": "게로온천 당일치기 입욕료·영업시간 | 게로 여행 | JAPULSE",
-    "title": "Gero onsen: Day-use bathing fees & opening hours | JAPULSE",
-    "description": "Gero: Day-use bathing fees & opening hours. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/ginzan/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/ginzan/",
-    "source_title": "긴잔 온천 당일치기 입욕료·겨울 여행·교통 | JAPULSE",
-    "title": "Ginzan onsen: Day-use fees, winter travel & access | JAPULSE",
-    "description": "Ginzan: Day-use fees, winter travel & access. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
     "page_type": "WebPage"
   },
   {
@@ -2259,66 +1512,12 @@
     "page_type": "WebPage"
   },
   {
-    "source": "season/cherry-blossoms/tokyo/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/cherry-blossoms/tokyo/",
-    "source_title": "도쿄 벚꽃 여행 가이드 | JAPULSE",
-    "title": "東京 桜 · 季節旅行ガイド | JAPULSE",
-    "description": "東京 桜 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/kyoto/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/cherry-blossoms/kyoto/",
-    "source_title": "교토 벚꽃 여행 가이드 | JAPULSE",
-    "title": "京都 桜 · 季節旅行ガイド | JAPULSE",
-    "description": "京都 桜 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/osaka/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/cherry-blossoms/osaka/",
-    "source_title": "오사카 벚꽃 여행 가이드 | JAPULSE",
-    "title": "大阪 桜 · 季節旅行ガイド | JAPULSE",
-    "description": "大阪 桜 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/sapporo/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/cherry-blossoms/sapporo/",
-    "source_title": "삿포로 벚꽃 여행 가이드 | JAPULSE",
-    "title": "札幌 桜 · 季節旅行ガイド | JAPULSE",
-    "description": "札幌 桜 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "season/winter/tokyo/",
     "language": "ja",
     "url": "https://japulse.com/ja/season/winter/tokyo/",
     "source_title": "도쿄 겨울 여행 가이드 | JAPULSE",
     "title": "東京 雪景色 · 季節旅行ガイド | JAPULSE",
     "description": "東京 雪景色 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/kyoto/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/winter/kyoto/",
-    "source_title": "교토 겨울 여행 가이드 | JAPULSE",
-    "title": "京都 雪景色 · 季節旅行ガイド | JAPULSE",
-    "description": "京都 雪景色 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/osaka/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/season/winter/osaka/",
-    "source_title": "오사카 겨울 여행 가이드 | JAPULSE",
-    "title": "大阪 雪景色 · 季節旅行ガイド | JAPULSE",
-    "description": "大阪 雪景色 · 季節旅行ガイド. 見頃は年や標高によって変わります。訪問前に開花・紅葉・積雪状況、天気、公共交通機関の運行情報を確認してください。",
     "page_type": "WebPage"
   },
   {
@@ -2367,24 +1566,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/noboribetsu/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/noboribetsu/",
-    "source_title": "노보리베쓰 온천 입욕료·당일치기·지옥계곡 | JAPULSE",
-    "title": "登別｜日帰り入浴料・地獄谷への旅行 | JAPULSE",
-    "description": "登別の日帰り入浴料・地獄谷への旅行を確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/jozankei/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/jozankei/",
-    "source_title": "조잔케이 온천 당일치기·요금·삿포로 교통 | JAPULSE",
-    "title": "定山渓｜日帰り入浴料・札幌からのアクセス | JAPULSE",
-    "description": "定山渓の日帰り入浴料・札幌からのアクセスを確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/kinosaki/",
     "language": "ja",
     "url": "https://japulse.com/ja/onsen/kinosaki/",
@@ -2400,24 +1581,6 @@
     "source_title": "아리마 온천 킨노유·긴노유 요금·운영 확인 | JAPULSE",
     "title": "有馬｜金の湯・銀の湯の料金と営業情報 | JAPULSE",
     "description": "有馬の金の湯・銀の湯の料金と営業情報を確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/gero/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/gero/",
-    "source_title": "게로온천 당일치기 입욕료·영업시간 | 게로 여행 | JAPULSE",
-    "title": "下呂｜日帰り入浴料・営業時間 | JAPULSE",
-    "description": "下呂の日帰り入浴料・営業時間を確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/ginzan/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/ginzan/",
-    "source_title": "긴잔 온천 당일치기 입욕료·겨울 여행·교통 | JAPULSE",
-    "title": "銀山｜日帰り入浴料・冬の旅行・アクセス | JAPULSE",
-    "description": "銀山の日帰り入浴料・冬の旅行・アクセスを確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
     "page_type": "WebPage"
   },
   {
@@ -2475,66 +1638,12 @@
     "page_type": "WebPage"
   },
   {
-    "source": "season/cherry-blossoms/tokyo/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/cherry-blossoms/tokyo/",
-    "source_title": "도쿄 벚꽃 여행 가이드 | JAPULSE",
-    "title": "东京 樱花 · 季节旅行指南 | JAPULSE",
-    "description": "东京 樱花 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/kyoto/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/cherry-blossoms/kyoto/",
-    "source_title": "교토 벚꽃 여행 가이드 | JAPULSE",
-    "title": "京都 樱花 · 季节旅行指南 | JAPULSE",
-    "description": "京都 樱花 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/osaka/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/cherry-blossoms/osaka/",
-    "source_title": "오사카 벚꽃 여행 가이드 | JAPULSE",
-    "title": "大阪 樱花 · 季节旅行指南 | JAPULSE",
-    "description": "大阪 樱花 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/cherry-blossoms/sapporo/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/cherry-blossoms/sapporo/",
-    "source_title": "삿포로 벚꽃 여행 가이드 | JAPULSE",
-    "title": "札幌 樱花 · 季节旅行指南 | JAPULSE",
-    "description": "札幌 樱花 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "season/winter/tokyo/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/season/winter/tokyo/",
     "source_title": "도쿄 겨울 여행 가이드 | JAPULSE",
     "title": "东京 雪景 · 季节旅行指南 | JAPULSE",
     "description": "东京 雪景 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/kyoto/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/winter/kyoto/",
-    "source_title": "교토 겨울 여행 가이드 | JAPULSE",
-    "title": "京都 雪景 · 季节旅行指南 | JAPULSE",
-    "description": "京都 雪景 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "season/winter/osaka/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/season/winter/osaka/",
-    "source_title": "오사카 겨울 여행 가이드 | JAPULSE",
-    "title": "大阪 雪景 · 季节旅行指南 | JAPULSE",
-    "description": "大阪 雪景 · 季节旅行指南. 观赏期会因年份和海拔而变化。请在出发前确认花期、红叶或积雪情况、天气和交通运行信息。",
     "page_type": "WebPage"
   },
   {
@@ -2583,24 +1692,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/noboribetsu/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/noboribetsu/",
-    "source_title": "노보리베쓰 온천 입욕료·당일치기·지옥계곡 | JAPULSE",
-    "title": "登别｜日归泡汤费用与地狱谷旅行 | JAPULSE",
-    "description": "查看登别的日归泡汤费用与地狱谷旅行，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/jozankei/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/jozankei/",
-    "source_title": "조잔케이 온천 당일치기·요금·삿포로 교통 | JAPULSE",
-    "title": "定山溪｜日归泡汤费用与札幌交通 | JAPULSE",
-    "description": "查看定山溪的日归泡汤费用与札幌交通，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/kinosaki/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/onsen/kinosaki/",
@@ -2619,24 +1710,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "onsen/gero/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/gero/",
-    "source_title": "게로온천 당일치기 입욕료·영업시간 | 게로 여행 | JAPULSE",
-    "title": "下吕｜日归泡汤费用与营业时间 | JAPULSE",
-    "description": "查看下吕的日归泡汤费用与营业时间，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/ginzan/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/ginzan/",
-    "source_title": "긴잔 온천 당일치기 입욕료·겨울 여행·교통 | JAPULSE",
-    "title": "银山｜日归泡汤费用、冬季旅行与交通 | JAPULSE",
-    "description": "查看银山的日归泡汤费用、冬季旅行与交通，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
     "source": "onsen/dogo/",
     "language": "zh-cn",
     "url": "https://japulse.com/zh-cn/onsen/dogo/",
@@ -2652,87 +1725,6 @@
     "source_title": "아타미 온천 당일치기·Fuua 요금·도쿄 교통 | JAPULSE",
     "title": "热海｜日归温泉、Fuua费用与东京交通 | JAPULSE",
     "description": "查看热海的日归温泉、Fuua费用与东京交通，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kaga/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/kaga/",
-    "source_title": "가가 온천 야마시로 소유 입욕료·교통 | JAPULSE",
-    "title": "Kaga Onsen: Yamashiro Soyu bathing fees & access | JAPULSE",
-    "description": "Kaga Onsen: Yamashiro Soyu bathing fees & access. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kaga/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/kaga/",
-    "source_title": "가가 온천 야마시로 소유 입욕료·교통 | JAPULSE",
-    "title": "加賀温泉｜山代温泉総湯の入浴料・アクセス | JAPULSE",
-    "description": "加賀温泉の山代温泉総湯の入浴料・アクセスを確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kaga/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/kaga/",
-    "source_title": "가가 온천 야마시로 소유 입욕료·교통 | JAPULSE",
-    "title": "加贺温泉｜山代温泉总汤费用与交通 | JAPULSE",
-    "description": "查看加贺温泉的山代温泉总汤费用与交通，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kinugawa/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/kinugawa/",
-    "source_title": "기누가와 온천 무료 족욕·닛코 교통·여행 | JAPULSE",
-    "title": "Kinugawa Onsen: Free footbaths, Nikko access & travel | JAPULSE",
-    "description": "Kinugawa Onsen: Free footbaths, Nikko access & travel. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kinugawa/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/kinugawa/",
-    "source_title": "기누가와 온천 무료 족욕·닛코 교통·여행 | JAPULSE",
-    "title": "鬼怒川温泉｜無料足湯・日光へのアクセス・旅行 | JAPULSE",
-    "description": "鬼怒川温泉の無料足湯・日光へのアクセス・旅行を確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/kinugawa/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/kinugawa/",
-    "source_title": "기누가와 온천 무료 족욕·닛코 교통·여행 | JAPULSE",
-    "title": "鬼怒川温泉｜免费足汤、日光交通与旅行 | JAPULSE",
-    "description": "查看鬼怒川温泉的免费足汤、日光交通与旅行，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/shibu/",
-    "language": "en",
-    "url": "https://japulse.com/en/onsen/shibu/",
-    "source_title": "시부 온천 오유 당일치기·입욕료·외탕 안내 | JAPULSE",
-    "title": "Shibu Onsen: Oyu day-use fees & public bath rules | JAPULSE",
-    "description": "Shibu Onsen: Oyu day-use fees & public bath rules. Compare facility information and access; confirm current fees, opening hours and bathing rules with the official facility.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/shibu/",
-    "language": "ja",
-    "url": "https://japulse.com/ja/onsen/shibu/",
-    "source_title": "시부 온천 오유 당일치기·입욕료·외탕 안내 | JAPULSE",
-    "title": "渋温泉｜大湯の日帰り入浴料・外湯の利用条件 | JAPULSE",
-    "description": "渋温泉の大湯の日帰り入浴料・外湯の利用条件を確認。施設別の利用情報と交通を比較し、最新の料金・営業時間・入浴条件は施設の公式案内でご確認ください。",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "onsen/shibu/",
-    "language": "zh-cn",
-    "url": "https://japulse.com/zh-cn/onsen/shibu/",
-    "source_title": "시부 온천 오유 당일치기·입욕료·외탕 안내 | JAPULSE",
-    "title": "涩温泉｜大汤日归泡汤费用与外汤规则 | JAPULSE",
-    "description": "查看涩温泉的大汤日归泡汤费用与外汤规则，比较设施使用信息与交通；最新费用、营业时间与入浴条件请以设施官方信息为准。",
     "page_type": "WebPage"
   }
 ]

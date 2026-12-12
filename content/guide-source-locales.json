@@ -14,13 +14,13 @@
     },
     "where-to-watch": {
       "sections": [
-        ["Where to find live cameras in Japan", "To see a particular location such as Shibuya in Tokyo or Dotonbori in Osaka, open the regional camera list, then follow the provider’s original YouTube link. JAPAN NOW brings public camera information and source links from several areas together in one guide."],
+        ["Where to find live cameras in Japan", "To see a particular location such as Shibuya in Tokyo or Dotonbori in Osaka, open the regional camera list, then follow the provider’s original YouTube link. JAPULSE brings public camera information and source links from several areas together in one guide."],
         ["How to check whether a broadcast is live", "A camera information page opening does not mean the camera is currently broadcasting live. On the original YouTube page, check the LIVE indicator, whether the picture is recent and whether the broadcast has ended. Some videos may be recordings or temporarily interrupted streams."],
         ["If the video will not play", "Some broadcasts cannot be embedded on external sites or may have regional restrictions. If playback fails within this site, try the original YouTube link and source page shown on the camera guide."],
         ["Use cameras as supporting information", "Live cameras are a supplementary reference for weather and local atmosphere. Check official local guidance for important decisions about road restrictions, overall crowd levels, or climbing and swimming safety."]
       ],
       "faq": [
-        ["Are Japan’s live cameras free to view?", "JAPAN NOW’s camera information pages are free to read. External video platforms have their own terms, and mobile data charges are separate."],
+        ["Are Japan’s live cameras free to view?", "JAPULSE’s camera information pages are free to read. External video platforms have their own terms, and mobile data charges are separate."],
         ["Do the cameras broadcast 24 hours a day?", "It depends on the broadcast. Continuous live coverage is not guaranteed; check each provider’s actual status."]
       ]
     },
@@ -59,13 +59,13 @@
     },
     "where-to-watch": {
       "sections": [
-        ["日本のライブカメラを探す場所", "東京・渋谷や大阪・道頓堀など特定の場所を見たい場合は、地域別カメラ一覧から提供者の元のYouTube配信へ進む方法が簡単です。JAPAN NOWは複数地域の公開カメラ情報と元リンクをまとめた案内サイトです。"],
+        ["日本のライブカメラを探す場所", "東京・渋谷や大阪・道頓堀など特定の場所を見たい場合は、地域別カメラ一覧から提供者の元のYouTube配信へ進む方法が簡単です。JAPULSEは複数地域の公開カメラ情報と元リンクをまとめた案内サイトです。"],
         ["本当にライブ配信か確認する方法", "カメラの紹介ページが開くことと、現在ライブ配信中であることは異なります。元のYouTubeページでLIVE表示、映像の新しさ、配信終了の案内を確認してください。以前の録画や一時中断中の配信もあります。"],
         ["映像が再生されない場合", "外部サイトへの埋め込みが許可されていない配信や、地域制限のある配信があります。このサイト内で再生できない場合は、カメラ案内にある元のYouTubeリンクと出典ページを試してください。"],
         ["利用上の注意", "ライブカメラは天気や現地の雰囲気を知る補助的な手段です。交通規制、観光地全体の混雑、登山・海水浴の安全など重要な判断は、地域の公式案内と合わせて確認してください。"]
       ],
       "faq": [
-        ["日本のライブカメラは無料ですか？", "JAPAN NOWのカメラ案内ページは無料で閲覧できます。外部動画サービスの利用条件やデータ通信料は別途確認してください。"],
+        ["日本のライブカメラは無料ですか？", "JAPULSEのカメラ案内ページは無料で閲覧できます。外部動画サービスの利用条件やデータ通信料は別途確認してください。"],
         ["カメラは24時間配信していますか？", "配信ごとに異なります。常時ライブ配信は保証されないため、各提供者の実際の状況を確認してください。"]
       ]
     },
@@ -104,13 +104,13 @@
     },
     "where-to-watch": {
       "sections": [
-        ["在哪里寻找日本实时摄像头？", "想看东京涩谷或大阪道顿堀等特定地点，可以先查看地区摄像头列表，再打开提供方的原始YouTube视频。JAPAN NOW集中整理多个地区的公开摄像头信息与来源链接。"],
+        ["在哪里寻找日本实时摄像头？", "想看东京涩谷或大阪道顿堀等特定地点，可以先查看地区摄像头列表，再打开提供方的原始YouTube视频。JAPULSE集中整理多个地区的公开摄像头信息与来源链接。"],
         ["如何确认是真正的直播？", "摄像头介绍页面可以打开，不代表视频目前正在直播。请在原始YouTube页面确认LIVE标识、画面是否为近期，以及是否提示直播已结束。有些视频可能是过去的录像或暂时中断的直播。"],
         ["视频无法播放时", "部分直播不允许嵌入外部网站，或存在地区限制。如果站内播放失败，请尝试摄像头指南中的原始YouTube链接和来源页面。"],
         ["使用时的注意事项", "实时摄像头仅用于辅助了解天气或当地氛围。涉及交通管制、景点整体人流、登山或海水浴安全等重要判断，请同时查阅当地官方指引。"]
       ],
       "faq": [
-        ["日本实时摄像头可以免费查看吗？", "JAPAN NOW的摄像头指南页面可免费阅读。外部视频平台的使用条款及数据流量费用另计。"],
+        ["日本实时摄像头可以免费查看吗？", "JAPULSE的摄像头指南页面可免费阅读。外部视频平台的使用条款及数据流量费用另计。"],
         ["摄像头全天24小时直播吗？", "因直播而异。无法保证始终直播，请确认各提供方的实际状态。"]
       ]
     },
