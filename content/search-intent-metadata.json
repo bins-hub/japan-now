@@ -443,5 +443,35 @@
     "description": "후쿠오카에서 성인 3명이 다자이후에 다녀올 때 하카타역 버스와 덴진 전철 비용, 규슈국립박물관 입장료를 더해 비교했습니다.",
     "page_type": "Article",
     "ko_only": true
+  },
+  {
+    "source": "guides/parents-nikko-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-nikko-day-cost/",
+    "source_title": "부모님과 닛코 당일치기 총비용: 아사쿠사 출발 3명 | JAPULSE",
+    "title": "부모님과 닛코 당일치기 총비용: 아사쿠사 출발 3명 | JAPULSE",
+    "description": "도쿄 아사쿠사에서 성인 3명이 닛코에 다녀올 때 NIKKO PASS와 특급 요금, 도쇼구 입장료까지 더해 비교했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-yokohama-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-yokohama-day-cost/",
+    "source_title": "부모님과 요코하마 당일치기 총비용: 도쿄 출발 3명 | JAPULSE",
+    "title": "부모님과 요코하마 당일치기 총비용: 도쿄 출발 3명 | JAPULSE",
+    "description": "시부야와 도쿄역에서 성인 3명이 요코하마에 다녀올 때 전철비와 에어캐빈 요금을 더해, 패스가 이득인지 비교했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-kobe-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-kobe-day-cost/",
+    "source_title": "부모님과 고베 당일치기 총비용: 오사카 출발 3명 | JAPULSE",
+    "title": "부모님과 고베 당일치기 총비용: 오사카 출발 3명 | JAPULSE",
+    "description": "오사카에서 성인 3명이 고베에 다녀올 때 전철과 순환버스, 포트타워 65세 할인과 허브원 요금까지 더해 계산했습니다.",
+    "page_type": "Article",
+    "ko_only": true
   }
 ]
