@@ -397,5 +397,35 @@
     "description": "성인 3명이 캐리어를 들고 나리타공항에서 신주쿠까지 갈 때 나리타 익스프레스와 스카이라이너의 총액과 환승을 비교했습니다.",
     "page_type": "Article",
     "ko_only": true
+  },
+  {
+    "source": "guides/parents-kusatsu-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-kusatsu-cost/",
+    "source_title": "부모님과 구사쓰 온천 총비용: 버스와 특급, 당일과 1박 | JAPULSE",
+    "title": "부모님과 구사쓰 온천 총비용: 버스와 특급, 당일과 1박 | JAPULSE",
+    "description": "도쿄에서 성인 3명이 구사쓰 온천에 다녀올 때 버스와 특급열차 교통비, 입욕료를 더해 비교했습니다. 당일치기가 무리인지도 시간표로 따졌습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-beppu-yufuin-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-beppu-yufuin-cost/",
+    "source_title": "부모님과 벳푸·유후인 총비용: 후쿠오카 출발 3명 계산 | JAPULSE",
+    "title": "부모님과 벳푸·유후인 총비용: 후쿠오카 출발 3명 계산 | JAPULSE",
+    "description": "후쿠오카에서 성인 3명이 벳푸와 유후인에 다녀올 때 버스, 특급, 유후인노모리 요금과 온천 비용을 더해 비교했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-fuji-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-fuji-day-cost/",
+    "source_title": "부모님과 후지산 당일치기 총비용: 가와구치코 3명 계산 | JAPULSE",
+    "title": "부모님과 후지산 당일치기 총비용: 가와구치코 3명 계산 | JAPULSE",
+    "description": "신주쿠에서 가와구치코로 당일치기할 때 성인 3명의 교통비, 유람선, 로프웨이 비용을 더하고 흐린 날 돈을 아끼는 방법을 정리했습니다.",
+    "page_type": "Article",
+    "ko_only": true
   }
 ]
