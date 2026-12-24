@@ -473,5 +473,45 @@
     "description": "오사카에서 성인 3명이 고베에 다녀올 때 전철과 순환버스, 포트타워 65세 할인과 허브원 요금까지 더해 계산했습니다.",
     "page_type": "Article",
     "ko_only": true
+  },
+  {
+    "source": "guides/parents-miyajima-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-miyajima-day-cost/",
+    "source_title": "부모님과 미야지마 당일치기 총비용: 히로시마 출발 3명 | JAPULSE",
+    "title": "부모님과 미야지마 당일치기 총비용: 히로시마 출발 3명 | JAPULSE",
+    "description": "히로시마역에서 성인 3명이 미야지마에 다녀올 때 JR과 노면전차 승선권을 비교하고, 신사와 로프웨이 요금까지 더했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-uji-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-uji-day-cost/",
+    "source_title": "부모님과 우지 반나절 총비용: 교토 출발 3명 | JAPULSE",
+    "title": "부모님과 우지 반나절 총비용: 교토 출발 3명 | JAPULSE",
+    "description": "교토역에서 성인 3명이 우지에 다녀올 때 전철비와 뵤도인 입장료, 봉황당 안쪽 관람료까지 더해 계산했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-kanazawa-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-kanazawa-day-cost/",
+    "source_title": "부모님과 가나자와 하루 총비용: 65세 할인 넣은 3명 | JAPULSE",
+    "title": "부모님과 가나자와 하루 총비용: 65세 할인 넣은 3명 | JAPULSE",
+    "description": "가나자와역에서 성인 3명이 겐로쿠엔과 가나자와성을 볼 때 버스 하루권이 이득인지, 65세 무료와 공항버스까지 넣어 계산했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-nagasaki-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-nagasaki-day-cost/",
+    "source_title": "부모님과 나가사키 당일치기 총비용: 후쿠오카 출발 3명 | JAPULSE",
+    "title": "부모님과 나가사키 당일치기 총비용: 후쿠오카 출발 3명 | JAPULSE",
+    "description": "후쿠오카에서 성인 3명이 나가사키에 다녀올 때 고속버스와 신칸센 할인표를 비교하고, 전차와 입장료까지 더했습니다.",
+    "page_type": "Article",
+    "ko_only": true
   }
 ]
