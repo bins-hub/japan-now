@@ -36,33 +36,6 @@
     "page_type": "WebPage"
   },
   {
-    "source": "cameras/shibuya/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/shibuya/",
-    "source_title": "도쿄 시부야 실시간 카메라｜교차로·여행 가이드 | JAPULSE",
-    "title": "도쿄 시부야 실시간 카메라｜교차로·여행 가이드 | JAPULSE",
-    "description": "시부야 스크램블 교차로 공개 라이브 카메라와 하치코 출구, 센터가이 산책, 주변 맛집 안내를 확인하세요. 실제 생중계 여부는 방송 원본에서 확인합니다.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "cameras/sensoji/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/sensoji/",
-    "source_title": "도쿄 아사쿠사 센소지 실시간 카메라｜산책 | JAPULSE",
-    "title": "도쿄 아사쿠사 센소지 실시간 카메라｜산책 | JAPULSE",
-    "description": "아사쿠사 센소지 공개 라이브 카메라와 가미나리몬, 나카미세 상점가 산책, 주변 음식점 정보를 확인하세요. 상점 영업 여부는 별도로 확인해야 합니다.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "cameras/kabukicho/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/kabukicho/",
-    "source_title": "신주쿠 가부키초 라이브 카메라｜도쿄 야경 | JAPULSE",
-    "title": "신주쿠 가부키초 라이브 카메라｜도쿄 야경 | JAPULSE",
-    "description": "도쿄 신주쿠 가부키초 공개 카메라와 야경, 신주쿠역 동쪽 출구, 도보 동선 및 주변 식당 이용 팁을 소개합니다. 생중계 상태는 원본에서 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "cameras/dotonbori/",
     "language": "ko",
     "url": "https://japulse.com/cameras/dotonbori/",
@@ -72,30 +45,12 @@
     "page_type": "WebPage"
   },
   {
-    "source": "cameras/osaka-sky/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/osaka-sky/",
-    "source_title": "오사카 도심 야경 라이브 카메라｜우메다 전망 | JAPULSE",
-    "title": "오사카 도심 야경 라이브 카메라｜우메다 전망 | JAPULSE",
-    "description": "오사카 도심 스카이라인 공개 카메라와 야경, 우메다 전망시설, 도보 및 식사 계획에 도움이 되는 안내를 제공합니다. 전망대 운영은 공식 정보를 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
     "source": "cameras/arashiyama/",
     "language": "ko",
     "url": "https://japulse.com/cameras/arashiyama/",
     "source_title": "교토 아라시야마 대나무숲 라이브 카메라 | JAPULSE",
     "title": "교토 아라시야마 대나무숲 라이브 카메라 | JAPULSE",
     "description": "교토 아라시야마 대나무숲 공개 카메라와 도게츠교 산책, 교통 접근, 주변 음식점 탐색 방법을 안내합니다. 현재 영상 여부는 방송 제공자에게 확인하세요.",
-    "page_type": "WebPage"
-  },
-  {
-    "source": "cameras/fuji/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/fuji/",
-    "source_title": "후지산 실시간 카메라｜가와구치호 날씨·전망 | JAPULSE",
-    "title": "후지산 실시간 카메라｜가와구치호 날씨·전망 | JAPULSE",
-    "description": "후지산·가와구치호 공개 라이브 카메라와 구름·시야 확인 팁, 호숫가 산책 및 기상 주의사항을 살펴보세요. 실제 송출은 원본 방송에서 확인합니다.",
     "page_type": "WebPage"
   },
   {
@@ -151,15 +106,6 @@
     "title": "일본 NOW | 후지산 실시간 카메라·단풍·날씨·축제 | JAPULSE",
     "description": "일본 도시별 기온 예보와 카메라를 비교하고 날씨에 맞는 러닝·식사·삿포로 실내 및 전망 일정을 선택하세요. 무료코스·샤워·식사비와 입장마감을 함께 안내합니다.",
     "page_type": "CollectionPage"
-  },
-  {
-    "source": "cameras/haneda/",
-    "language": "ko",
-    "url": "https://japulse.com/cameras/haneda/",
-    "source_title": "하네다공항 실시간 카메라｜도쿄 항공기·터미널 | JAPULSE",
-    "title": "하네다공항 실시간 카메라｜도쿄 항공기·터미널 | JAPULSE",
-    "description": "하네다공항 공개 라이브 카메라와 T1·T2 촬영 화면, 터미널 간 이동, 식당 이용 정보를 확인하세요. 항공편 지연과 탑승 정보는 공식 안내가 기준입니다.",
-    "page_type": "WebPage"
   },
   {
     "source": "season/",
@@ -465,6 +411,36 @@
     "source_title": "부모님과 도쿄 하루 총비용: 지하철권과 스카이트리 3명 계산 | JAPULSE",
     "title": "부모님과 도쿄 하루 총비용: 지하철권과 스카이트리 3명 계산 | JAPULSE",
     "description": "도쿄 시내를 하루 돌아볼 때 성인 3명의 지하철권, 스카이트리, 공원 입장료를 더하고 아끼는 방법을 정리했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-nara-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-nara-day-cost/",
+    "source_title": "부모님과 나라 당일치기 총비용: 오사카 출발 3명 | JAPULSE",
+    "title": "부모님과 나라 당일치기 총비용: 오사카 출발 3명 | JAPULSE",
+    "description": "오사카 난바에서 성인 3명이 나라에 다녀올 때 긴테쓰 요금, 버스, 도다이지 입장료를 더하고 버스 1일권이 이득인지 계산했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-kamakura-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-kamakura-day-cost/",
+    "source_title": "부모님과 가마쿠라 당일치기 총비용: 도쿄 출발 3명 | JAPULSE",
+    "title": "부모님과 가마쿠라 당일치기 총비용: 도쿄 출발 3명 | JAPULSE",
+    "description": "도쿄에서 성인 3명이 가마쿠라에 다녀올 때 JR과 오다큐 프리패스 중 어느 쪽이 싼지, 대불과 하세데라 입장료까지 더해 비교했습니다.",
+    "page_type": "Article",
+    "ko_only": true
+  },
+  {
+    "source": "guides/parents-dazaifu-day-cost/",
+    "language": "ko",
+    "url": "https://japulse.com/guides/parents-dazaifu-day-cost/",
+    "source_title": "부모님과 다자이후 총비용: 후쿠오카 출발 3명 | JAPULSE",
+    "title": "부모님과 다자이후 총비용: 후쿠오카 출발 3명 | JAPULSE",
+    "description": "후쿠오카에서 성인 3명이 다자이후에 다녀올 때 하카타역 버스와 덴진 전철 비용, 규슈국립박물관 입장료를 더해 비교했습니다.",
     "page_type": "Article",
     "ko_only": true
   }

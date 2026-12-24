@@ -62,9 +62,14 @@ const ids = ["shibuya", "dotonbori", "fuji", "arashiyama", "hakata", "sapporo", 
 const paused = fs.existsSync(path.join(root, "content/locale-paused.json")); // foreign pages noindexed
 const languages = paused ? [{prefix:"", code:"ko"}] : [{prefix:"", code:"ko"}, {prefix:"en/",code:"en"}, {prefix:"ja/",code:"ja"}, {prefix:"zh-cn/",code:"zh-CN"}];
 const localeRoutes = paused ? {ko:""} : {ko:"",en:"en/",ja:"ja/","zh-CN":"zh-cn/"};
+const reviewNoindex = new Set(JSON.parse(read("content/review-noindex.json"))); // cameras kept out of search on purpose
 for (const id of ids) {
   for (const l of languages) {
     const url = "https://japulse.com/" + l.prefix + "cameras/" + id + "/";
+    if (reviewNoindex.has(url)) {
+      if (sitemap.has(url) || !/<meta name="robots" content="noindex,follow"/.test(read(l.prefix + "cameras/" + id + "/index.html"))) fail("Review-noindex camera must be noindex and outside sitemap: " + url);
+      continue;
+    }
     const meta = sitemap.get(url);
     if (!meta) { fail("Key camera missing from sitemap: " + url); continue; }
     if (meta.alternates.size !== (paused ? 2 : 5)) fail("Key camera missing 5 hreflang entries: " + url);
