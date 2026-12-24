@@ -35,7 +35,7 @@ for(const p of ['',...prefixes]){
  homeIds.push(html.match(/data-video-id="([^"]+)"/)[1]);
  const intro=html.match(/<section class="jp-intro">([\s\S]*?)<\/section>/)[1];
  const featured=html.match(/<section class="jp-section" id="featured">([\s\S]*?)<\/section>/)[1];
- assert.ok(intro.includes('/'+p+'move/narita-shinjuku/'),p+' homepage airport guide');
+ assert.ok(intro.includes('/'+p+'move/narita-shinjuku/')||(paused&&!p&&intro.includes('/guides/parents-narita-shinjuku-cost/')),p+' homepage airport guide'); // review mode: Korean home links the cost guide
  assert.ok(intro.includes('/'+p+'onsen/hakone/'),p+' homepage onsen guide');
  assert.ok(!intro.includes('data-jp-home-live'),p+' camera must follow travel guides');
  assert.ok(featured.includes('data-play-on-demand'),p+' camera should start on request');

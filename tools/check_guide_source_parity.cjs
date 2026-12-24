@@ -2,6 +2,7 @@
 // Korean is the single structure/data source for ONSEN and MOVE.
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),langs=['en','ja','zh-cn'];
+const paused=fs.existsSync(path.join(root,'content/locale-paused.json')); // foreign pages noindexed
 function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.isDirectory()?walk(path.join(dir,e.name)):e.name==='index.html'?[path.join(dir,e.name)]:[])}
 const selectors=['h2','h3','section','article','table','thead','tbody','tr','th','td','details','summary','select','option','input','button','img'];
 const images=h=>[...h.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m=>m[1]);
@@ -10,6 +11,7 @@ const koFirst=new Set(['osaka-nara','kyoto-nara','osaka-kobe','osaka-kyoto','kyo
 let compared=0;
 for(const family of ['onsen','move'])for(const source of walk(path.join(root,family))){
  if(koFirst.has(path.basename(path.dirname(source))))continue; // Korean page rewritten 2026-12-24; translations not updated yet
+ if(paused&&path.relative(root,source)==='move/index.html')continue; // review mode: Korean hub no longer lists noindexed airport pages
  const relative=path.relative(root,source),ko=fs.readFileSync(source,'utf8');
  for(const lang of langs){
   const file=path.join(root,lang,relative),html=fs.readFileSync(file,'utf8');

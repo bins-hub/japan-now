@@ -8,7 +8,7 @@
 2. 생성된 저장소의 **Add file → Upload files**에서 이 ZIP을 해제한 **폴더 안의 내용물**을 모두 업로드 후 Commit changes를 누르세요. ZIP 파일 자체를 업로드해서는 사이트가 뜨지 않습니다.
 3. 저장소의 **Settings → Pages → Build and deployment → Deploy from a branch → main / (root) → Save**를 설정하세요.
 4. 배포가 성공하면, **예상 주소**는 `https://japulse.com/` 입니다. 도메인 소유권과 배포 확인 전에는 실제 작동한다고 보장할 수 없습니다.
-5. 최신 디자인 홈페이지는 `/`, 기존 카메라 목록 UI는 `/classic.html`, 데모 페이지는 `/preview.html` 입니다.
+5. 최신 디자인 홈페이지는 `/` 입니다.
 
 ## SEO·GEO 설정
 

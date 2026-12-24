@@ -49,7 +49,7 @@ for(const slug of airportRoutes){
  assert.ok(html.includes('rel="canonical" href="'+url+'"'),path+' canonical missing');
  if(reviewNoindex.has(url)) assert.ok(/<meta name="robots" content="noindex,follow"/.test(html)&&!sitemap.includes('<loc>'+url+'</loc>'),path+' review-noindex page must be noindex and outside sitemap');
  else assert.ok(sitemap.includes('<loc>'+url+'</loc>'),path+' sitemap entry missing');
- assert.ok(home.includes('href="/move/'+slug+'/"'),path+' MOVE internal link missing');
+ assert.ok(/noindex/.test(html)||home.includes('href="/move/'+slug+'/"'),path+' MOVE internal link missing');
  assert.ok(html.includes('<title>') && html.includes('</title>'),path+' title missing');
  assert.ok(html.includes('name="description"'),path+' description missing');
  assert.ok(html.includes('google.com/maps/dir/'),path+' navigation map missing');

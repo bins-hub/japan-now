@@ -5,9 +5,7 @@
 ## 사이트
 
 - 메인 페이지: [JAPAN NOW](https://japulse.com/) (GitHub Pages 활성화 후 사용 가능)
-- 카메라 목록: [classic.html](https://japulse.com/classic.html)
 - 시부야 카메라: [cameras/shibuya](https://japulse.com/cameras/shibuya/)
-- 여행 데모: [preview.html](https://japulse.com/preview.html)
 
 ## GitHub Pages 활성화 (최초 1회)
 
