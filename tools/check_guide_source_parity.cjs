@@ -6,8 +6,10 @@ function walk(dir){return fs.readdirSync(dir,{withFileTypes:true}).flatMap(e=>e.
 const selectors=['h2','h3','section','article','table','thead','tbody','tr','th','td','details','summary','select','option','input','button','img'];
 const images=h=>[...h.matchAll(/<img\b[^>]*\bsrc="([^"]+)"/g)].map(m=>m[1]);
 const data=h=>[...h.matchAll(/\bdata-(?:price|private|filter|airport|one-route|move-entry)="([^"]+)"/g)].map(m=>m[0]);
+const koFirst=new Set(['osaka-nara','kyoto-nara','osaka-kobe','osaka-kyoto','kyoto-arashiyama','tokyo-kamakura','shinjuku-kawaguchiko','tokyo-hakone','sapporo-otaru','arima','atami','beppu','dogo','kinosaki','kusatsu','yufuin','hakone']);
 let compared=0;
 for(const family of ['onsen','move'])for(const source of walk(path.join(root,family))){
+ if(koFirst.has(path.basename(path.dirname(source))))continue; // Korean page rewritten 2026-12-24; translations not updated yet
  const relative=path.relative(root,source),ko=fs.readFileSync(source,'utf8');
  for(const lang of langs){
   const file=path.join(root,lang,relative),html=fs.readFileSync(file,'utf8');

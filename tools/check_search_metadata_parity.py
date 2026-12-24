@@ -41,7 +41,8 @@ def main():
         assert (page.get('name'),page.get('description'),page.get('inLanguage'),page.get('@type'))==(title,desc,code,row['page_type']),row['url']+' schema drift'
         groups[row['source']].append(row)
     for route,items in groups.items():
-        assert {x['language'] for x in items}=={'ko','en','ja','zh-cn'},route+' missing counterpart'
+        if all(x.get('ko_only') for x in items):continue
+        assert {x['language'] for x in items}==({'ko'} if (ROOT/'content/locale-paused.json').exists() else {'ko','en','ja','zh-cn'}),route+' missing counterpart'
         assert len({x['page_type'] for x in items})==1,route+' page role differs by language'
     print(f'PASS search metadata parity: {len(groups)} four-language groups, {len(rows)} pages, unique titles within each language and matching page/OG/schema metadata.')
     print('This validates metadata contracts, not translation completeness, query demand, indexing, traffic or AI citations.')

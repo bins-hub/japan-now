@@ -59,14 +59,15 @@ for (const [url, meta] of sitemap) {
   }
 }
 const ids = ["shibuya", "dotonbori", "fuji", "arashiyama", "hakata", "sapporo", "kabukicho", "sensoji", "osaka-sky", "haneda"];
-const languages = [{prefix:"", code:"ko"}, {prefix:"en/",code:"en"}, {prefix:"ja/",code:"ja"}, {prefix:"zh-cn/",code:"zh-CN"}];
-const localeRoutes = {ko:"",en:"en/",ja:"ja/","zh-CN":"zh-cn/"};
+const paused = fs.existsSync(path.join(root, "content/locale-paused.json")); // foreign pages noindexed
+const languages = paused ? [{prefix:"", code:"ko"}] : [{prefix:"", code:"ko"}, {prefix:"en/",code:"en"}, {prefix:"ja/",code:"ja"}, {prefix:"zh-cn/",code:"zh-CN"}];
+const localeRoutes = paused ? {ko:""} : {ko:"",en:"en/",ja:"ja/","zh-CN":"zh-cn/"};
 for (const id of ids) {
   for (const l of languages) {
     const url = "https://japulse.com/" + l.prefix + "cameras/" + id + "/";
     const meta = sitemap.get(url);
     if (!meta) { fail("Key camera missing from sitemap: " + url); continue; }
-    if (meta.alternates.size !== 5) fail("Key camera missing 5 hreflang entries: " + url);
+    if (meta.alternates.size !== (paused ? 2 : 5)) fail("Key camera missing 5 hreflang entries: " + url);
     for (const [code, prefix] of Object.entries(localeRoutes)) if (meta.alternates.get(code) !== "https://japulse.com/" + prefix + "cameras/" + id + "/") fail("Wrong reciprocal language link: " + url + " " + code);
     const file = read(l.prefix + "cameras/" + id + "/index.html");
     if (!file.includes("JAPULSE TRIP DEPTH START")) fail("Travel guide missing: " + url);

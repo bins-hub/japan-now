@@ -22,7 +22,7 @@ for(const lang of langs){
   for(const id of ids)if(!html.includes('id="'+id+'"'))errs.push("Missing course "+id+" in "+file);
   const canonical=(html.match(/<link rel="canonical" href="([^"]+)"/)||[])[1];
   if(canonical!=="https://japulse.com/"+lang+"run-eat/")errs.push("Canonical changed: "+file);
-  if((html.match(/<link rel="alternate" hreflang=/g)||[]).length!==5)errs.push("Hreflang count changed: "+file);
+  if((html.match(/<link rel="alternate" hreflang=/g)||[]).length!==(require("node:fs").existsSync(require("node:path").join(__dirname,"../content/locale-paused.json"))&&!/^(?:en|ja|zh-cn)\//.test(file)?2:5))errs.push("Hreflang count changed: "+file);
   if((html.match(/<h1(?:\s[^>]*)?>/g)||[]).length!==1)errs.push("H1 changed: "+file);
 }
 for(const token of ["requestAnimationFrame","getPointAtLength","prefers-reduced-motion","IntersectionObserver","aria-label","t.complete"])if(!js.includes(token))errs.push("Missing animation/accessibility feature: "+token);

@@ -6,6 +6,8 @@ const xml=fs.readFileSync(path.join(root,'sitemap.xml'),'utf8');
 const pages=new Set([...xml.matchAll(/<loc>(https:\/\/japulse\.com\/[^<]*)<\/loc>/g)].map(m=>new URL(m[1]).pathname));
 // Pages kept out of the index during AdSense review stay linkable but are not sitemap pages.
 const reviewNoindex=new Set(JSON.parse(fs.readFileSync(path.join(root,'content/review-noindex.json'),'utf8')).map(u=>new URL(u).pathname));
+const pausedFile=path.join(root,'content/locale-paused.json');
+if(fs.existsSync(pausedFile))for(const u of JSON.parse(fs.readFileSync(pausedFile,'utf8')).urls)reviewNoindex.add(new URL(u).pathname);
 const failures=[];let links=0,foreign=0;
 const fileFor=p=>path.join(root,p.endsWith('/')?p.slice(1)+'index.html':p.slice(1));
 for(const page of pages){

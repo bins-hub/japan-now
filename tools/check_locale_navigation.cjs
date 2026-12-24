@@ -1,5 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),vm=require('node:vm');
+const paused=fs.existsSync(path.join(__dirname,'../content/locale-paused.json')); // foreign pages noindexed
+const koOnly=new Set(JSON.parse(fs.readFileSync(path.join(__dirname,'../content/ko-only.json'),'utf8')));
 const root=path.resolve(__dirname,'..'),prefixes=['en/','ja/','zh-cn/'];
 const urls=[...fs.readFileSync(path.join(root,'sitemap.xml'),'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>m[1]);
 let anchors=0,scripts=0;
@@ -12,7 +14,7 @@ for(const url of urls){
   for(const section of ['live','now','run-eat','local-food','season','onsen','move'])assert.ok(services[1].includes('/'+prefix+section+'/'),url+' unreachable service '+section);
  }
  const langs=[...html.matchAll(/<link\b[^>]*hreflang="([^"]+)"/g)].map(m=>m[1]);
- assert.deepEqual(new Set(langs),new Set(['ko','en','ja','zh-CN','x-default']),url+' must expose reciprocal language metadata');
+ assert.deepEqual(new Set(langs),new Set((paused||koOnly.has(url))?['ko','x-default']:['ko','en','ja','zh-CN','x-default']),url+' must expose reciprocal language metadata');
  let body=html;
  const languageNav=/<nav\b(?=[^>]*(?:class="(?:jp-lang|langs)"|aria-label="Language[^\"]*"|id="jp-language-route-switch"))[^>]*>[\s\S]*?<\/nav>/g;
  if(base)assert.equal((body.match(languageNav)||[]).length,0,url+' internal language picker');
